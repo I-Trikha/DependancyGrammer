@@ -37,7 +37,7 @@ We extract layer-wise attention matrices from **mBERT** (bert-base-multilingual-
 │   ├── fig3_layer_analysis.png
 │   └── fig4_depth_change.png
 ├── Project-dependency-grammar-built-by-LLMs.pdf    # Reference paper
-├── PROPOSAL_SANDEEP_KUMAR_GUPTA_240928.pdf         # Project proposal
+├── PROPOSAL.pdf         # Project proposal
 └── Voita-et-al.pdf                                 # Reference paper
 ```
 
